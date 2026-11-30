@@ -1883,5 +1883,14 @@
       }
     ]
   },
-  "oliverResolver": "http://137.23.54.247:3000/oliver-resolve"
+  "oliverResolver": "http://137.23.54.247:3000/oliver-resolve",
+  "playbackSources": [
+    "fourK",
+    "cno",
+    "addon",
+    "saved"
+  ],
+  "addonUrls": [
+    "https://oliverflix-sources.vercel.app"
+  ]
 }
