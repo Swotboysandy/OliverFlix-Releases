@@ -546,31 +546,30 @@
     "top10Series": {
       "title": "Top 10 Series in Netflix Today",
       "ids": [
-        "80232398",
-        "81443393",
-        "81450827",
-        "81406373",
-        "81922765",
-        "81278456",
-        "81904993",
+        "82643833",
         "81737430",
-        "81728970",
-        "80204890"
+        "81772075",
+        "83193449",
+        "81446288",
+        "83164037",
+        "81941626",
+        "81983578",
+        "81788927"
       ]
     },
     "top10Movies": {
       "title": "Top 10 Movies in Netflix Today",
       "ids": [
-        "81661375",
-        "82156122",
-        "81744440",
-        "82739701",
-        "81772320",
-        "82716160",
-        "81641433",
-        "82709712",
-        "80081701",
-        "81713690"
+        "83074116",
+        "83072510",
+        "82647423",
+        "82193859",
+        "82083479",
+        "82714669",
+        "81900289",
+        "81212809",
+        "81987289",
+        "83064751"
       ]
     }
   },
@@ -1046,16 +1045,16 @@
     "top10": {
       "title": "Top 10 with Prime",
       "ids": [
-        "0N1TD2P7D1XJATRPEGPCLED5XB",
-        "0S3QYI59BAEI5KVLHCKSR91YGD",
-        "0KAW4T6OOSAPQJVCFDCOXNLGJU",
-        "0KEP4A6DWRKFYQFTSU5RXHEAN2",
-        "0LB9T0DVF6RAL7XFN9BHF632TL",
-        "0QL016992N86EED5P1FO3ER0P5",
-        "0JPO4K5N74PBUO518K2CT96SEP",
-        "0HDHQAUF5LPWOJRCO025LFJSJI",
-        "0PDOKMV9CRLOMO5EUKNCUJLG4Q",
-        "0K7MRTWL4S2D8WNYR4XQFD3A64"
+        "0M0MP41XNWVO29LL977I63Z58J",
+        "0NOR9X5XVBQF6R6EULLBQUP4VF",
+        "0HO94I0AOI0XWNSDT4ECJW33GP",
+        "0JR1HW3DKS4N7GZ6LHDJA6THZA",
+        "0IMGC145OSCTVPUWXJ8Y1AJNAM",
+        "0LHTLQWXITS7NO60KJKW9DJ2T0",
+        "0TUVXIO58IUNEPNBF8363Z7YGL",
+        "0HZDL8XBXUA64O92IHI8L9XEWJ",
+        "0LZE6VBB9ZOX939G8NKPPDTFEV",
+        "0M2G8658P8OKVE2JF5FG9PBEIP"
       ]
     },
     "hero": {
