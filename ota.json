@@ -1,7 +1,7 @@
 {
-  "version": "5.9.3-20",
-  "appVersion": "5.9.3",
-  "url": "https://github.com/Swotboysandy/OliverFlix-Releases/releases/download/ota-5.9.3-20/index.android.bundle",
-  "sha256": "26b1d8885f943eb0e83484dc4b958b9be133b261e5834d279113d58796f65ad7",
-  "notes": ""
+  "version": "5.9.8-1",
+  "appVersion": "5.9.8",
+  "url": "https://github.com/Swotboysandy/OliverFlix-Releases/releases/download/ota-5.9.8-1/index.android.bundle",
+  "sha256": "d45065c102092c5480512e6e991c18e8384ce51435cb8abf897dc2ff8f4934ee",
+  "notes": "Faster details with cached artwork and an inline skeleton. Improved Netflix Continue Watching."
 }
