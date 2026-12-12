@@ -1,7 +1,7 @@
 {
-  "version": "5.9.8-3",
+  "version": "5.9.8-4",
   "appVersion": "5.9.8",
-  "url": "https://github.com/Swotboysandy/OliverFlix-Releases/releases/download/ota-5.9.8-3/index.android.bundle",
-  "sha256": "6df575385d6e84ed79d6a29616d93df51820a15322aca78fba0ab2674d207433",
-  "notes": "Faster repeat opens using saved catalogues, Details artwork, and episode lists. Less background image loading on home screens."
+  "url": "https://github.com/Swotboysandy/OliverFlix-Releases/releases/download/ota-5.9.8-4/index.android.bundle",
+  "sha256": "a3545170d685bc9f1901766df7b1bc8e0f768721c2547d75e0661c53e6a01287",
+  "notes": "More reliable Resume from saved positions. Details prepares playback links before you press Play and shows more available audio languages."
 }
