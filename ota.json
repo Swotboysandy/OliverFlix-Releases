@@ -1,7 +1,7 @@
 {
-  "version": "5.9.8-2",
+  "version": "5.9.8-3",
   "appVersion": "5.9.8",
-  "url": "https://github.com/Swotboysandy/OliverFlix-Releases/releases/download/ota-5.9.8-2/index.android.bundle",
-  "sha256": "1c77619ed88adb420fd1793c4e2fd0605c708dc6379141f44fe88179b2258325",
-  "notes": "Aurora quality choices, VLC resume, and offline download playback improvements."
+  "url": "https://github.com/Swotboysandy/OliverFlix-Releases/releases/download/ota-5.9.8-3/index.android.bundle",
+  "sha256": "6df575385d6e84ed79d6a29616d93df51820a15322aca78fba0ab2674d207433",
+  "notes": "Faster repeat opens using saved catalogues, Details artwork, and episode lists. Less background image loading on home screens."
 }
