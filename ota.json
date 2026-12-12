@@ -1,7 +1,7 @@
 {
-  "version": "5.9.8-4",
+  "version": "5.9.8-5",
   "appVersion": "5.9.8",
-  "url": "https://github.com/Swotboysandy/OliverFlix-Releases/releases/download/ota-5.9.8-4/index.android.bundle",
-  "sha256": "a3545170d685bc9f1901766df7b1bc8e0f768721c2547d75e0661c53e6a01287",
-  "notes": "More reliable Resume from saved positions. Details prepares playback links before you press Play and shows more available audio languages."
+  "url": "https://github.com/Swotboysandy/OliverFlix-Releases/releases/download/ota-5.9.8-5/index.android.bundle",
+  "sha256": "df0f5ab2550efb3e0ec268b3ccb4388a86f8e433c1e80a2492795c505e3979ec",
+  "notes": "Checks quality links before listing them and puts available Aurora choices first. Brings the bottom bar back to Details and simplifies the audio language row."
 }
