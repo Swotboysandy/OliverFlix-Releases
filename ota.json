@@ -1,7 +1,7 @@
 {
-  "version": "5.9.8-7",
+  "version": "5.9.8-8",
   "appVersion": "5.9.8",
-  "url": "https://github.com/Swotboysandy/OliverFlix-Releases/releases/download/ota-5.9.8-7/index.android.bundle",
-  "sha256": "f942b79718190b6f2de689f27fa04719beba3e166fa5a11732d9ffb7a38f11fb",
-  "notes": "Improved 4K startup on Wi-Fi, Hindi audio selection, and playback controls."
+  "url": "https://github.com/Swotboysandy/OliverFlix-Releases/releases/download/ota-5.9.8-8/index.android.bundle",
+  "sha256": "5ed08467109976819b6c050692ffa97aa105577b4b484ba7a4f10967d5f4e29f",
+  "notes": "Updated playback priority and improved recovery when video stalls."
 }
