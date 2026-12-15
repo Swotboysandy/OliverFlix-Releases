@@ -1,7 +1,7 @@
 {
-  "version": "5.9.8-8",
+  "version": "5.9.8-9",
   "appVersion": "5.9.8",
-  "url": "https://github.com/Swotboysandy/OliverFlix-Releases/releases/download/ota-5.9.8-8/index.android.bundle",
-  "sha256": "5ed08467109976819b6c050692ffa97aa105577b4b484ba7a4f10967d5f4e29f",
-  "notes": "Updated playback priority and improved recovery when video stalls."
+  "url": "https://github.com/Swotboysandy/OliverFlix-Releases/releases/download/ota-5.9.8-9/index.android.bundle",
+  "sha256": "1e8494fa7bfe946aa67703cd8af8506f0430e478b6a7680568957596ed028e46",
+  "notes": "Improved thumbnails, clearer audio labels, and easier quality switching."
 }
