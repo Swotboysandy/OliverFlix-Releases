@@ -1,7 +1,7 @@
 {
-  "version": "5.9.8-6",
+  "version": "5.9.8-7",
   "appVersion": "5.9.8",
-  "url": "https://github.com/Swotboysandy/OliverFlix-Releases/releases/download/ota-5.9.8-6/index.android.bundle",
-  "sha256": "bce530d4a67efcd19a1e03a1f7e8b148d12764b6251912a9bc75678c34de9ed3",
-  "notes": "Verified sources are listed in Quality with Aurora first in green. Adds banner and wordmark fallbacks and keeps quality checks in the background."
+  "url": "https://github.com/Swotboysandy/OliverFlix-Releases/releases/download/ota-5.9.8-7/index.android.bundle",
+  "sha256": "f942b79718190b6f2de689f27fa04719beba3e166fa5a11732d9ffb7a38f11fb",
+  "notes": "Improved 4K startup on Wi-Fi, Hindi audio selection, and playback controls."
 }
