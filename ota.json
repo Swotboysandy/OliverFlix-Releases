@@ -1,7 +1,7 @@
 {
-  "version": "5.9.8-10",
+  "version": "5.9.8-11",
   "appVersion": "5.9.8",
-  "url": "https://github.com/Swotboysandy/OliverFlix-Releases/releases/download/ota-5.9.8-10/index.android.bundle",
-  "sha256": "d3790bf482fe4e49942a0757d0c0c07a62ac1678efaba7b2074bdc4e657c0895",
-  "notes": "Faster Hindi playback, improved resume, and slightly lower subtitles."
+  "url": "https://github.com/Swotboysandy/OliverFlix-Releases/releases/download/ota-5.9.8-11/index.android.bundle",
+  "sha256": "09540f3ba10230505eef645952a9d34570dfb440f387518c61a902d77f434628",
+  "notes": "Improved playback fallback and audio selection. Updated Sony LIV banners and larger title logos."
 }
