@@ -1,7 +1,7 @@
 {
-  "version": "5.9.8-11",
+  "version": "5.9.8-12",
   "appVersion": "5.9.8",
-  "url": "https://github.com/Swotboysandy/OliverFlix-Releases/releases/download/ota-5.9.8-11/index.android.bundle",
-  "sha256": "09540f3ba10230505eef645952a9d34570dfb440f387518c61a902d77f434628",
-  "notes": "Improved playback fallback and audio selection. Updated Sony LIV banners and larger title logos."
+  "url": "https://github.com/Swotboysandy/OliverFlix-Releases/releases/download/ota-5.9.8-12/index.android.bundle",
+  "sha256": "3af83d9c4fc4beb606a2955e3f64b6b09ae1f500a6b4ab32f4804e8d12eb6d84",
+  "notes": "Improved automatic buffering recovery and earlier playback preparation for movies and episodes."
 }
