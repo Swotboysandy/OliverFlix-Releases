@@ -1,7 +1,7 @@
 {
-  "version": "5.9.8-9",
+  "version": "5.9.8-10",
   "appVersion": "5.9.8",
-  "url": "https://github.com/Swotboysandy/OliverFlix-Releases/releases/download/ota-5.9.8-9/index.android.bundle",
-  "sha256": "1e8494fa7bfe946aa67703cd8af8506f0430e478b6a7680568957596ed028e46",
-  "notes": "Improved thumbnails, clearer audio labels, and easier quality switching."
+  "url": "https://github.com/Swotboysandy/OliverFlix-Releases/releases/download/ota-5.9.8-10/index.android.bundle",
+  "sha256": "d3790bf482fe4e49942a0757d0c0c07a62ac1678efaba7b2074bdc4e657c0895",
+  "notes": "Faster Hindi playback, improved resume, and slightly lower subtitles."
 }
