@@ -1,7 +1,7 @@
 {
-  "version": "5.9.8-12",
-  "appVersion": "5.9.8",
-  "url": "https://github.com/Swotboysandy/OliverFlix-Releases/releases/download/ota-5.9.8-12/index.android.bundle",
-  "sha256": "3af83d9c4fc4beb606a2955e3f64b6b09ae1f500a6b4ab32f4804e8d12eb6d84",
-  "notes": "Improved automatic buffering recovery and earlier playback preparation for movies and episodes."
+  "version": "5.9.9-1",
+  "appVersion": "5.9.9",
+  "url": "https://github.com/Swotboysandy/OliverFlix-Releases/releases/download/ota-5.9.9-1/index.android.bundle",
+  "sha256": "e9e4f4cc8420b36ab988eac1c3604cfba2caacb24b8a0c2e5834ce66e1401e80",
+  "notes": "Oliver pages show titles again, and video keeps playing in picture-in-picture."
 }
