@@ -1,7 +1,7 @@
 {
-  "version": "5.9.12-1",
-  "appVersion": "5.9.12",
-  "url": "https://github.com/Swotboysandy/OliverFlix-Releases/releases/download/ota-5.9.12-1/index.android.bundle",
-  "sha256": "874c54cc2ad32833461a5fe2b4bcf737b423509e628f2f8de9c5c78c6c631be0",
-  "notes": "Hindi label on the title page is centred."
+  "version": "5.9.13-1",
+  "appVersion": "5.9.13",
+  "url": "https://github.com/Swotboysandy/OliverFlix-Releases/releases/download/ota-5.9.13-1/index.android.bundle",
+  "sha256": "a9fe4a4b31f5f1fbde2bbd906f7f47f2707a907957d468c7485bb8a056425f20",
+  "notes": "Titles start playing faster."
 }
