@@ -1,7 +1,7 @@
 {
-  "version": "5.9.11-1",
-  "appVersion": "5.9.11",
-  "url": "https://github.com/Swotboysandy/OliverFlix-Releases/releases/download/ota-5.9.11-1/index.android.bundle",
-  "sha256": "0a607ce31b3b8cdd9c1152e6634190db68969af73ef05d4c4f95655c398b31a1",
-  "notes": "Missing posters are back, Nostalgia TV no longer loops ads, and My List and Categories feel smoother."
+  "version": "5.9.12-1",
+  "appVersion": "5.9.12",
+  "url": "https://github.com/Swotboysandy/OliverFlix-Releases/releases/download/ota-5.9.12-1/index.android.bundle",
+  "sha256": "874c54cc2ad32833461a5fe2b4bcf737b423509e628f2f8de9c5c78c6c631be0",
+  "notes": "Hindi label on the title page is centred."
 }
