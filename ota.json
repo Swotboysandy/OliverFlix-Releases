@@ -1,7 +1,7 @@
 {
-  "version": "5.9.9-1",
-  "appVersion": "5.9.9",
-  "url": "https://github.com/Swotboysandy/OliverFlix-Releases/releases/download/ota-5.9.9-1/index.android.bundle",
-  "sha256": "e9e4f4cc8420b36ab988eac1c3604cfba2caacb24b8a0c2e5834ce66e1401e80",
-  "notes": "Oliver pages show titles again, and video keeps playing in picture-in-picture."
+  "version": "5.9.11-1",
+  "appVersion": "5.9.11",
+  "url": "https://github.com/Swotboysandy/OliverFlix-Releases/releases/download/ota-5.9.11-1/index.android.bundle",
+  "sha256": "0a607ce31b3b8cdd9c1152e6634190db68969af73ef05d4c4f95655c398b31a1",
+  "notes": "Missing posters are back, Nostalgia TV no longer loops ads, and My List and Categories feel smoother."
 }
