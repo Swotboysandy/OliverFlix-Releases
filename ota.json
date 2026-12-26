@@ -1,7 +1,7 @@
 {
-  "version": "5.9.13-2",
+  "version": "5.9.13-3",
   "appVersion": "5.9.13",
-  "url": "https://github.com/Swotboysandy/OliverFlix-Releases/releases/download/ota-5.9.13-2/index.android.bundle",
-  "sha256": "d43745a3d1f21e81fc296556916729e69283a4178b2df8edd559110f58aef708",
-  "notes": "Nostalgia TV channels tune faster. Hindi shown once on the title page."
+  "url": "https://github.com/Swotboysandy/OliverFlix-Releases/releases/download/ota-5.9.13-3/index.android.bundle",
+  "sha256": "27133f78b8886c73f02553ded6d32dbbe2e3d0c6fd40ac254e0caaf5c66a6c8d",
+  "notes": "Improved recovery from frozen starts and buffering after pause. Auto quality and subtitles now follow playback speed. Fixed stale 4K retries and unwanted download-ahead on mobile data."
 }
