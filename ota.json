@@ -1,7 +1,7 @@
-{
-  "version": "5.9.13-3",
-  "appVersion": "5.9.13",
-  "url": "https://github.com/Swotboysandy/OliverFlix-Releases/releases/download/ota-5.9.13-3/index.android.bundle",
-  "sha256": "27133f78b8886c73f02553ded6d32dbbe2e3d0c6fd40ac254e0caaf5c66a6c8d",
-  "notes": "Improved recovery from frozen starts and buffering after pause. Auto quality and subtitles now follow playback speed. Fixed stale 4K retries and unwanted download-ahead on mobile data."
+﻿{
+    "version":  "5.9.13-4",
+    "appVersion":  "5.9.13",
+    "url":  "https://github.com/Swotboysandy/OliverFlix-Releases/releases/download/ota-5.9.13-4/index.android.bundle",
+    "sha256":  "40ff114db9a0fbeb4f9b4ef143a584c2112e0c6dafef3977afe925c9ca2f3b68",
+    "notes":  "Predictive preloading from search and Continue Watching. Fixed Hindi-original shows (e.g. Mirzapur) selecting broken 360p dubs instead of 1080p. Improved error-reel rejection (64s HLS rounding), Hindi audio selection, and silent retry/buffer tracking."
 }
