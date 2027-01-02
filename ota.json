@@ -1,7 +1,7 @@
 {
-  "version": "5.9.13-6",
+  "version": "5.9.13-7",
   "appVersion": "5.9.13",
-  "url": "https://github.com/Swotboysandy/OliverFlix-Releases/releases/download/ota-5.9.13-6/index.android.bundle",
-  "sha256": "185186d51a2d63c7234b407e94b9334eceeb283b09ac83138546f3e675897542",
-  "notes": "Removed the Atlantic-backed source and its preloading, cached and addon playback routes."
+  "url": "https://github.com/Swotboysandy/OliverFlix-Releases/releases/download/ota-5.9.13-7/index.android.bundle",
+  "sha256": "7a0e6152867df3c4b55865231f64daf8c69c321891644f90d97bfa38680db005",
+  "notes": "Prioritize Movy in movie page fallback and retain Oliver source labels."
 }
