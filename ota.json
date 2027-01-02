@@ -1,7 +1,7 @@
 {
-  "version": "5.9.13-5",
+  "version": "5.9.13-6",
   "appVersion": "5.9.13",
-  "url": "https://github.com/Swotboysandy/OliverFlix-Releases/releases/download/ota-5.9.13-5/index.android.bundle",
-  "sha256": "b25bfb2ec3cf94fb4a2e94de747572c9b5967262279d27563618670a2850c392",
-  "notes": ""
+  "url": "https://github.com/Swotboysandy/OliverFlix-Releases/releases/download/ota-5.9.13-6/index.android.bundle",
+  "sha256": "185186d51a2d63c7234b407e94b9334eceeb283b09ac83138546f3e675897542",
+  "notes": "Removed the Atlantic-backed source and its preloading, cached and addon playback routes."
 }
